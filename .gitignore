@@ -3,11 +3,17 @@
 Thumbs.db
 .idea/
 .vscode/
+*.swp
+*.swo
+*~
 
 # Logs and local temp files
 *.log
+*.log.*
 tmp/
 temp/
+.tmp/
+.cache/
 
 # Kubernetes sensitive files
 kubeconfig
@@ -21,3 +27,47 @@ admin.conf
 secret*.yaml
 *-secret.yaml
 
+# Environment and credential files
+.env
+.env.*
+!.env.example
+*.env
+github-token.txt
+token.txt
+pat.txt
+credentials.txt
+credential*.txt
+password*.txt
+secret*.txt
+*.credentials
+
+# Cloud and tool credentials
+.aws/
+.azure/
+.gcloud/
+.kube/
+.docker/config.json
+
+# Kubernetes generated output and local records
+*-kubeconfig
+*.kubeconfig.yaml
+cluster-info.txt
+nodes.txt
+pods-all.txt
+deployments-all.txt
+k8s-install-record/
+
+# Archives that may contain exported images or configs
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
+
+# Large/offline artifacts
+*.rpm
+*.iso
+*.img
+*.qcow2
+*.vmdk
