@@ -1,0 +1,23 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs and local temp files
+*.log
+tmp/
+temp/
+
+# Kubernetes sensitive files
+kubeconfig
+*.kubeconfig
+admin.conf
+*.key
+*.crt
+*.pem
+*.token
+*.secret
+secret*.yaml
+*-secret.yaml
+
